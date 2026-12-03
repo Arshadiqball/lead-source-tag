@@ -1,0 +1,8 @@
+{
+  "options": [
+    "site",
+    "referral",
+    "outbound"
+  ],
+  "chosen": "referral"
+}
